@@ -1,0 +1,34 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+/auth.json
+/storage/*.key
+
+# Dependencies
+/node_modules/
+/vendor/
+
+# Generated assets and runtime files
+/public/build/
+/public/hot
+/public/storage
+/storage/pail/
+*.log
+
+# Test and tooling caches
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+Homestead.json
+Homestead.yaml

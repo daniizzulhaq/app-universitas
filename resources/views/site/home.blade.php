@@ -1,0 +1,15 @@
+@extends('layouts.app')
+
+@section('content')
+    @include('site.home.hero')
+    @include('site.home.quick-links')
+    @include('site.home.stats')
+    @include('site.home.about')
+    @include('site.home.programs')
+    @include('site.home.news')
+    @include('site.home.info')
+    @include('site.home.achievements')
+    @include('site.home.gallery')
+    @include('site.home.pmb')
+    @include('site.home.location')
+@endsection
