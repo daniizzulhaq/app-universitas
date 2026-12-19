@@ -10,7 +10,6 @@
 /vendor/
 
 # Generated assets and runtime files
-/public/build/
 /public/hot
 /public/storage
 /storage/pail/

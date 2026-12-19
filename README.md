@@ -23,7 +23,7 @@ Login admin: `/admin/login` dengan `ADMIN_EMAIL` / `ADMIN_PASSWORD` dari `.env`
 ## Deploy ke cPanel
 1. Di komputer lokal: `composer install --no-dev --optimize-autoloader` dan `npm run build`.
 2. Unggah seluruh proyek **kecuali** `node_modules` ke mis. `/home/USER/app-universitas`.
-   Pastikan folder `public/build` ikut terunggah (folder ini di-*gitignore*).
+   Pastikan folder `public/build` ikut terunggah. Hasil `npm run build` dapat di-commit ke GitHub.
 3. Isi `public_html` dengan isi folder `public/`, lalu ubah dua path di `public_html/index.php`:
    ```php
    require __DIR__.'/../app-universitas/vendor/autoload.php';
